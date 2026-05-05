@@ -1,0 +1,6 @@
+import java.io.BufferedReader;
+import java.io.InputStreamReader;
+import java.util.Random;
+import java.util.Arrays;
+
+public class Problema5_17 { static BufferedReader br=new BufferedReader(new InputStreamReader(System.in)); static int leer(String m)throws Exception{System.out.print(m);return Integer.parseInt(br.readLine());} public static void main(String[]args)throws Exception{int n=leer("No. de alumnos: "), x=leer("No. de materias por alumno: "); String[] nom=new String[n]; int[][] cal=new int[n][x]; int[] prom=new int[n]; for(int i=0;i<n;i++){System.out.print("Nombre: "); nom[i]=br.readLine(); int s=0; for(int j=0;j<x;j++){cal[i][j]=leer("Calif "+(j+1)+": "); s+=cal[i][j];} prom[i]=s/x;} for(int i=0;i<n-1;i++)for(int j=0;j<n-1-i;j++)if(nom[j].compareToIgnoreCase(nom[j+1])>0){String tn=nom[j];nom[j]=nom[j+1];nom[j+1]=tn;int[] tc=cal[j];cal[j]=cal[j+1];cal[j+1]=tc;int tp=prom[j];prom[j]=prom[j+1];prom[j+1]=tp;} int sg=0; System.out.print("Nombre	"); for(int j=0;j<x;j++)System.out.print("Calif "+(j+1)+"	"); System.out.println("Promedio"); for(int i=0;i<n;i++){System.out.print(nom[i]+"	"); for(int j=0;j<x;j++)System.out.print(cal[i][j]+"	"); System.out.println(prom[i]); sg+=prom[i];} System.out.println("Promedio del Gpo.= "+(sg/n)); } }

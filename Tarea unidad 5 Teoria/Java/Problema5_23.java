@@ -1,0 +1,1 @@
+public class Problema5_23 { public static void main(String[]args){ char[] arr={'1','5','3','8','6','2'}; String cadena=""; for(char c:arr)cadena+=c; int numero=Integer.parseInt(cadena); System.out.println("La cadena es "+cadena); System.out.println("Convertido a numero y multiplicado por 2 es "+(numero*2)); } }

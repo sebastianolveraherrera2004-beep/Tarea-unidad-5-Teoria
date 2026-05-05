@@ -1,0 +1,6 @@
+import java.io.BufferedReader;
+import java.io.InputStreamReader;
+import java.util.Random;
+import java.util.Arrays;
+
+public class Problema5_15 { static BufferedReader br=new BufferedReader(new InputStreamReader(System.in)); static int leer(String m)throws Exception{System.out.print(m);return Integer.parseInt(br.readLine());} public static void main(String[]args)throws Exception{Random r=new Random(); int filas=leer("Filas: "), cols=leer("Columnas: "); int[][] M=new int[filas][cols]; for(int i=0;i<filas;i++)for(int j=0;j<cols;j++)M[i][j]=-9+r.nextInt(30); imprimir("Matriz",M); System.out.println("Transpuesta:"); for(int c=0;c<cols;c++){for(int f=0;f<filas;f++)System.out.print(M[f][c]+"	");System.out.println();} if(filas==cols){int s=0; for(int i=0;i<filas;i++)if(M[i][i]%2!=0)s+=M[i][i]; System.out.println("Es cuadrada."); System.out.println("Suma de impares de diagonal = "+s);} else {int s=0; for(int i=0;i<filas;i++)for(int j=0;j<cols;j++) if((i==0||i==filas-1||j==0||j==cols-1)&&M[i][j]%7==0)s+=M[i][j]; System.out.println("No es cuadrada."); System.out.println("Suma de multiplos de 7 de periferia = "+s);} } static void imprimir(String t,int[][]m){System.out.println(t); for(int[] f:m){for(int v:f)System.out.print(v+"	");System.out.println();}} }

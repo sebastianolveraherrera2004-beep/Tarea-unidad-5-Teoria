@@ -1,0 +1,1 @@
+public class Problema5_7 { public static void main(String[]args){ System.out.println("Enunciado: dado un arreglo irregular de enteros, recorrer cada renglon e imprimir el menor y el mayor acumulado conforme se avanza por sus columnas."); } }

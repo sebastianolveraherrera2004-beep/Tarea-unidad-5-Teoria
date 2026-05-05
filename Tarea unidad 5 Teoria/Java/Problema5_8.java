@@ -1,0 +1,1 @@
+public class Problema5_8 { public static void main(String[]args){ char[][] A={ {'a','z','r','e','G','7','Q','q'}, {'w','i','T','d','H','5','s','L','k','d'}, {'f','a'}, {'x','c','v','m'}, {'a','f','h','y','B','o'} }; for(int i=0;i<A.length;i++){ System.out.print("Renglon "+i+": "); for(char ch:A[i]) System.out.print("["+ch+"]"); System.out.println(); } } }
